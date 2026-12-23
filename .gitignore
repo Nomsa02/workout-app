@@ -48,3 +48,10 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Python generated files
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
